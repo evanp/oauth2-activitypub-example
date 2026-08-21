@@ -12,6 +12,6 @@
     "@web/test-runner-commands": "^0.6.0",
     "@web/test-runner-chrome": "^0.13.0",
     "@esm-bundle/chai": "^4.3.4",
-    "sinon": "^17.0.1"
+    "sinon": "^22.1.0"
   }
 }
